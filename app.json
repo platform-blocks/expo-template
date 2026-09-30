@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "Platform Blocks App",
-    "slug": "platform-blocks-app",
-    "version": "1.0.0",
-    "scheme": "platformblocksapp",
+    "name": "plocks App",
+    "slug": "plocks-app",
+    "version": "0.1.0",
+    "scheme": "plocksapp",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
